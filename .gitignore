@@ -1,0 +1,17 @@
+# Carpetas de Terraform
+.terraform/
+terraform.tfstate.d/
+
+# Archivos de estado
+*.tfstate
+*.tfstate.backup
+
+# Lock files
+.terraform.lock.hcl
+
+# Archivos de logs
+*.log
+
+# Archivos de credenciales sensibles (si los tuvieras)
+*.tfvars
+*.tfvars.json
